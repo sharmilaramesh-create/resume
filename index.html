@@ -14,6 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root{--ink:#15243a;--muted:#627087;--navy:#101d32;--blue:#426b9d;--gold:#c69a55;--paper:#f7f8fa;--line:#e4e8ee;--white:#fff}
+    .skip-link{position:fixed;top:-60px;left:16px;z-index:10;padding:10px 14px;border-radius:6px;background:#fff;color:var(--navy);font-weight:700;box-shadow:0 4px 18px rgba(0,0,0,.2)}.skip-link:focus{top:12px}a:focus-visible,button:focus-visible{outline:3px solid #dfb875;outline-offset:3px}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
     .top{position:sticky;top:0;z-index:5;background:rgba(16,29,50,.96);backdrop-filter:blur(12px);color:white;border-bottom:1px solid rgba(255,255,255,.1)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:18px}.brand span{color:#dfb875}.links{display:flex;gap:25px;align-items:center;font-size:13px;color:#d4dce7}.links a:hover{color:#e5bd7d}.menu{display:none;background:none;border:1px solid #65758b;color:white;border-radius:8px;padding:7px 10px}
     .hero{background:var(--navy);color:white;position:relative;overflow:hidden;padding:100px 0 94px}.hero:before{content:"";position:absolute;width:570px;height:570px;border:1px solid rgba(220,180,115,.16);border-radius:50%;right:-90px;top:-260px;box-shadow:0 0 0 65px rgba(220,180,115,.035),0 0 0 130px rgba(220,180,115,.025)}.eyebrow{color:#dfb875;text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:700}.hero h1{font:800 clamp(42px,7vw,76px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;max-width:780px;margin:22px 0}.hero h1 em{font-style:normal;color:#dfb875}.hero p{max-width:650px;color:#c2ccda;font-size:17px;margin:0 0 32px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:6px;font-weight:700;font-size:13px;transition:.2s}.primary{background:#d8ae70;color:#17243a}.primary:hover{background:#edc98e;transform:translateY(-2px)}.ghost{border:1px solid #62728a;color:white}.ghost:hover{border-color:#dfb875;color:#dfb875}.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:58px;color:#aebbd0;font-size:12px}.hero-meta span:before{content:"";display:inline-block;width:6px;height:6px;background:#d8ae70;border-radius:50%;margin:0 9px 1px 0}
@@ -28,8 +29,9 @@
   </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="#home">SHARMILA <span>RAMESH</span></a><button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button><nav class="links"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#initiatives">Initiatives</a><a href="#credentials">Credentials</a><a href="#community">Community</a><a href="#contact">Contact</a></nav></div></header>
-<main>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="top"><div class="wrap nav"><a class="brand" href="#home">SHARMILA <span>RAMESH</span></a><button class="menu" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">Menu</button><nav class="links" id="primary-navigation" aria-label="Primary navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#initiatives">Initiatives</a><a href="#credentials">Credentials</a><a href="#community">Community</a><a href="#contact">Contact</a></nav></div></header>
+<main id="main-content" tabindex="-1">
 <section class="hero" id="home"><div class="wrap"><div class="eyebrow">Professional Portfolio · Bengaluru, India</div><h1>Connecting technology,<br><em>delivery &amp; people.</em></h1><p>IT consulting, project management and management consulting, with a people-first approach to delivery, collaboration and community impact.</p><div class="actions"><a class="btn primary" href="#contact">Connect with me ↗</a><a class="btn ghost" href="https://www.linkedin.com/in/sharmila-ramesh-3a43712/" target="_blank" rel="noopener">LinkedIn profile ↗</a><button class="btn ghost" onclick="window.print()">Print / Save as PDF</button></div><div class="hero-meta"><span>IT Consulting</span><span>Project Management</span><span>Management Consulting</span><span>Community Leadership</span></div></div></section>
 <section id="about"><div class="wrap"><div class="section-head"><div class="kicker">01 / About</div><h2>Professional focus, human impact.</h2><p>A practical, collaborative approach to technology initiatives and the people who make them successful.</p></div><div class="about-grid"><div class="about-copy"><p>Sharmila Ramesh is a Bengaluru-based professional whose public profile highlights services in IT consulting, project management and management consulting.</p><p>Her professional interests span structured delivery, stakeholder collaboration, continuous learning and creating opportunities for people to contribute and grow.</p><p>Alongside professional pursuits, she has maintained a long-standing commitment to community service and leadership through volunteering organisations.</p></div><div class="quote">“Bring people together, create clarity, and turn shared intent into meaningful outcomes.”<small>Working philosophy</small></div></div></div></section>
 <section class="focus" id="expertise"><div class="wrap"><div class="section-head"><div class="kicker">02 / Areas of focus</div><h2>Where I contribute</h2><p>Core professional service areas and complementary strengths reflected in my profile and initiatives.</p></div><div class="cards"><article class="card"><div class="num">01</div><h3>IT Consulting</h3><p>Working across technology contexts to understand needs, align stakeholders and support practical outcomes.</p></article><article class="card"><div class="num">02</div><h3>Project Management</h3><p>Bringing structure to planning, coordination, communication and delivery across teams and initiatives.</p></article><article class="card"><div class="num">03</div><h3>Management Consulting</h3><p>Connecting business priorities, people and execution through clear thinking and collaborative problem-solving.</p></article><article class="card"><div class="num">04</div><h3>Industry Engagement</h3><p>Building conversations between organisations, institutions and emerging talent to create shared value.</p></article><article class="card"><div class="num">05</div><h3>Agile Practices</h3><p>Applying agile principles, iterative learning and team collaboration to improve ways of working.</p></article><article class="card"><div class="num">06</div><h3>Community Leadership</h3><p>Supporting service-oriented initiatives, volunteer teams and community participation over the long term.</p></article></div></div></section>
@@ -39,5 +41,38 @@
 <section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="kicker">06 / Contact</div><h2>Let's connect.</h2><p>Open to meaningful conversations around technology, project delivery, consulting, industry–academia collaboration and community initiatives.</p></div><div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/sharmila-ramesh-3a43712/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="btn ghost" href="https://github.com/sharmilaramesh-create" target="_blank" rel="noopener">GitHub profile ↗</a></div></div></section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Sharmila Ramesh. All rights reserved.</span><span>Designed as a professional portfolio · <a href="#home">Back to top ↑</a></span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const menuButton = document.querySelector('.menu');
+  const navigation = document.querySelector('#primary-navigation');
+
+  const closeNavigation = () => {
+    navigation.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Open navigation');
+  };
+
+  menuButton.addEventListener('click', () => {
+    const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+    if (isExpanded) {
+      closeNavigation();
+      return;
+    }
+    navigation.classList.add('open');
+    menuButton.setAttribute('aria-expanded', 'true');
+    menuButton.setAttribute('aria-label', 'Close navigation');
+  });
+
+  navigation.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', closeNavigation);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+      closeNavigation();
+      menuButton.focus();
+    }
+  });
+</script>
 </body></html>
